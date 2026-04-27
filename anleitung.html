@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1F2024" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <title>Anleitung · Wohnungs-Website warten</title>
+  <meta name="description" content="Schritt-für-Schritt-Anleitung, wie du deine Wohnungs-Website pflegst, Bilder austauschst und Inhalte änderst." />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23E89B5C'/%3E%3Ctext x='50' y='70' font-family='serif' font-size='60' fill='%23FFF' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="anleitung.css" />
+</head>
+<body class="docs">
+
+  <a href="#main" class="skip-link">Zum Inhalt springen</a>
+
+  <!-- DOCS-HEADER -->
+  <header class="docs-header">
+    <div class="container">
+      <div class="topbar__row">
+        <a href="index.html" class="wordmark wordmark--link">
+          <span class="wordmark__dot"></span>
+          <span>Zurück zur Wohnungs-Website</span>
+        </a>
+        <span class="badge badge--accent">Anleitung</span>
+      </div>
+      <span class="caps caps--accent">Wartung &amp; Pflege</span>
+      <h1 class="topbar__title">So pflegst du <em>deine Website.</em></h1>
+      <p class="topbar__sub">Klick eine Karte an oder scrolle durch — jeder Schritt ist einzeln erklärt. Die Suche oben hilft dir, etwas Bestimmtes&nbsp;zu&nbsp;finden.</p>
+    </div>
+  </header>
+
+  <!-- SUCHE / SCHNELLZUGRIFF -->
+  <section class="docs-search">
+    <div class="container">
+      <div class="docs-search__box">
+        <svg class="docs-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>
+        </svg>
+        <input type="search" id="docsSearch" placeholder="Wonach suchst du? z. B. ‚Telefonnummer‘, ‚Bilder‘, ‚Preis‘…" autocomplete="off" />
+        <button class="docs-search__clear" id="docsSearchClear" aria-label="Suche löschen" hidden>×</button>
+      </div>
+      <p class="docs-search__hint" id="docsSearchHint" hidden></p>
+    </div>
+  </section>
+
+  <main id="main" class="docs-main">
+    <div class="container">
+
+      <!-- KAPITEL-INDEX (Schnellzugriff Cards) -->
+      <nav class="docs-toc" aria-label="Kapitel">
+        <a href="#k-erste-schritte" class="docs-toc__card">
+          <span class="docs-toc__num">1</span>
+          <span class="docs-toc__title">Erste Schritte</span>
+          <span class="docs-toc__hint">Was du brauchst, bevor du loslegst</span>
+        </a>
+        <a href="#k-text" class="docs-toc__card">
+          <span class="docs-toc__num">2</span>
+          <span class="docs-toc__title">Texte ändern</span>
+          <span class="docs-toc__hint">Telefon, Mail, Preis, Daten</span>
+        </a>
+        <a href="#k-bilder" class="docs-toc__card">
+          <span class="docs-toc__num">3</span>
+          <span class="docs-toc__title">Bilder austauschen</span>
+          <span class="docs-toc__hint">Slideshow &amp; Galerie</span>
+        </a>
+        <a href="#k-deploy" class="docs-toc__card">
+          <span class="docs-toc__num">4</span>
+          <span class="docs-toc__title">Online stellen</span>
+          <span class="docs-toc__hint">Auf GitHub Pages hochladen</span>
+        </a>
+        <a href="#k-update" class="docs-toc__card">
+          <span class="docs-toc__num">5</span>
+          <span class="docs-toc__title">Updates pushen</span>
+          <span class="docs-toc__hint">Änderungen veröffentlichen</span>
+        </a>
+        <a href="#k-troubleshooting" class="docs-toc__card">
+          <span class="docs-toc__num">6</span>
+          <span class="docs-toc__title">Wenn etwas hakt</span>
+          <span class="docs-toc__hint">Häufige Probleme &amp; Lösungen</span>
+        </a>
+      </nav>
+
+      <!-- KAPITEL 1 — ERSTE SCHRITTE -->
+      <section class="docs-chapter" id="k-erste-schritte">
+        <h2 class="docs-chapter__title"><span class="docs-chapter__badge">1</span> Erste Schritte</h2>
+        <p class="docs-chapter__lead">Bevor du loslegst, brauchst du nur einen Texteditor und einen Browser. Klick die Schritte zum Aufklappen&nbsp;an.</p>
+
+        <details class="docs-step" open>
+          <summary><span class="docs-step__num">1.1</span> Was du brauchst<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <ul class="docs-list">
+              <li><strong>Einen Texteditor.</strong> Auf dem iPad funktioniert <a href="https://apps.apple.com/at/app/textastic-code-editor-9/id1049254261" target="_blank" rel="noopener">Textastic</a> hervorragend. Auf dem Mac/PC empfehle ich <a href="https://code.visualstudio.com/" target="_blank" rel="noopener">Visual Studio Code</a> (kostenlos).</li>
+              <li><strong>Einen Browser.</strong> Safari, Chrome oder Firefox — was du eh schon hast.</li>
+              <li><strong>Den Projektordner.</strong> Die Dateien <code>index.html</code>, <code>styles.css</code>, <code>script.js</code>, <code>anleitung.html</code>, <code>anleitung.css</code> und der Ordner <code>images/</code>.</li>
+              <li><strong>Einen GitHub-Account</strong> (kostenlos, falls noch nicht vorhanden): <a href="https://github.com/signup" target="_blank" rel="noopener">github.com/signup</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">1.2</span> Lokal testen<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Bevor du Änderungen ins Netz stellst, schau sie dir lokal an. Doppelklick auf <code>index.html</code> — die Seite öffnet sich im Browser.</p>
+            <p class="docs-tip"><strong>Tipp:</strong> Die Seite funktioniert auch ohne Server. Slideshow, Lightbox und alles andere laufen direkt aus dem Doppelklick.</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">1.3</span> Wie du Suchen &amp; Ersetzen verwendest<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Die meisten Änderungen machst du mit Suchen &amp; Ersetzen direkt im HTML.</p>
+            <ul class="docs-list">
+              <li><strong>Mac:</strong> <kbd>⌘</kbd> + <kbd>F</kbd> zum Suchen, <kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>F</kbd> zum Ersetzen</li>
+              <li><strong>Windows:</strong> <kbd>Strg</kbd> + <kbd>F</kbd> zum Suchen, <kbd>Strg</kbd> + <kbd>H</kbd> zum Ersetzen</li>
+              <li><strong>iPad (Textastic):</strong> Lupen-Symbol oben rechts antippen</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <!-- KAPITEL 2 — TEXTE ÄNDERN -->
+      <section class="docs-chapter" id="k-text">
+        <h2 class="docs-chapter__title"><span class="docs-chapter__badge">2</span> Texte ändern</h2>
+        <p class="docs-chapter__lead">Alle Texte stehen direkt in <code>index.html</code>. Such einfach den Text, den du ändern willst.</p>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">2.1</span> Telefonnummer ändern<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Such nach <code>1902024</code> in <code>index.html</code>. Du findest die Nummer an drei Stellen:</p>
+            <ol class="docs-list docs-list--ol">
+              <li>Im <code>tel:</code>-Link (z. B. <code>tel:+436641902024</code>)</li>
+              <li>Im sichtbaren Text (z. B. <code>0664&amp;nbsp;/ 190&amp;nbsp;20&amp;nbsp;24</code>)</li>
+              <li>Im WhatsApp-Link (<code>wa.me/436641902024</code>)</li>
+              <li>Im Impressum</li>
+            </ol>
+            <p class="docs-tip"><strong>Wichtig:</strong> Beim <code>tel:</code> und <code>wa.me</code> die internationale Schreibweise verwenden: <code>+43</code> ohne führende 0. Statt 0664 also <code>+43664</code>.</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">2.2</span> E-Mail-Adresse ändern<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Such nach <code>Daniel.Penzendorfer</code> und ersetze die Adresse überall (Kontaktkarte und Impressum).</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">2.3</span> Hauptüberschrift &amp; Slogan<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Such nach <code>Wohnen mit Substanz</code>. Der Block sieht so aus:</p>
+            <pre class="docs-code">&lt;h1 class="topbar__title"&gt;Wohnen mit Substanz — &lt;em&gt;mitten in St. Valentin.&lt;/em&gt;&lt;/h1&gt;</pre>
+            <p>Den Text zwischen <code>&lt;em&gt;</code> und <code>&lt;/em&gt;</code> wird orange hervorgehoben.</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">2.4</span> Zahlen &amp; Fakten anpassen<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Die animierten Zahlen oben (72&nbsp;m², 6,25&nbsp;m², 3, 1999) findest du im HTML so:</p>
+            <pre class="docs-code">&lt;span class="counter" data-target="72" data-decimals="0"&gt;0&lt;/span&gt;</pre>
+            <p>Ändere einfach den Wert hinter <code>data-target=</code>. Bei Kommazahlen verwendest du einen Punkt im <code>data-target</code> — die Anzeige formatiert automatisch mit Komma:</p>
+            <pre class="docs-code">data-target="6.25" data-decimals="2"  →  zeigt: 6,25</pre>
+            <p>Die <strong>großen Quickfacts-Kacheln</strong> (Wohnfläche, Zimmer, Terrasse, Laubengang…) findest du in der Sektion „Auf einen Blick“. Such nach <code>class="quickfact"</code>.</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">2.5</span> Adresse oder Stockwerk ändern<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Such nach <code>Siegfriedstraße</code> oder <code>3.&amp;nbsp;Stock</code> (das <code>&amp;nbsp;</code> ist ein geschütztes Leerzeichen — bitte mit ändern).</p>
+            <p class="docs-tip"><strong>Tipp:</strong> Wenn sich die Adresse ändert, muss auch der Karten-Pin angepasst werden. Such nach <code>48.17087</code> — dort steht die GPS-Position. Die richtigen Koordinaten findest du auf <a href="https://www.openstreetmap.org" target="_blank" rel="noopener">openstreetmap.org</a>: Adresse suchen, dann Rechtsklick auf Pin → „Adresse anzeigen“.</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">2.6</span> Lage-Liste (Entfernungen) ändern<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Such nach <code>class="lage__list"</code>. Die Liste sieht so aus:</p>
+            <pre class="docs-code">&lt;li&gt;&lt;span class="lage__icon"&gt;🚆&lt;/span&gt;&lt;span class="lage__text"&gt;&lt;strong&gt;ÖBB-Hauptbahnhof&lt;/strong&gt; · 5&amp;nbsp;Min zu Fuß&lt;/span&gt;&lt;/li&gt;</pre>
+            <p>Du kannst Einträge kopieren, löschen oder Emojis tauschen. Aktuelle Einträge: ÖBB (5 Min), A1 (3 km), Supermarkt (400 m), Bäckerei (400 m), Apotheke (200 m), Ärztezentrum (800 m), Schule &amp; Kindergarten (800 m), Valentinum (200 m), Freibad (150 m).</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">2.7</span> Instagram-Handle ändern<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Such nach <code>penzmann</code>. Instagram ist als 4. Kontaktkarte in der Kontakt-Sektion eingebaut. Der Link sieht so aus:</p>
+            <pre class="docs-code">href="https://www.instagram.com/penzmann/"</pre>
+            <p>Auch die Anzeige <code>@penzmann</code> auf der Karte und im Impressum ersetzen.</p>
+          </div>
+        </details>
+      </section>
+
+      <!-- KAPITEL 3 — BILDER -->
+      <section class="docs-chapter" id="k-bilder">
+        <h2 class="docs-chapter__title"><span class="docs-chapter__badge">3</span> Bilder austauschen</h2>
+        <p class="docs-chapter__lead">Alle Fotos liegen im Ordner <code>images/</code>. Du musst nur die Dateinamen beibehalten — dann passiert sonst nichts.</p>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">3.1</span> Slideshow-Bilder (Hero-Banner)<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Vier Bilder, alle <strong>Querformat</strong>, im Ordner <code>images/</code>:</p>
+            <ul class="docs-list">
+              <li><code>hero.jpg</code></li>
+              <li><code>hero-2.jpg</code></li>
+              <li><code>hero-3.jpg</code></li>
+              <li><code>hero-4.jpg</code></li>
+            </ul>
+            <p><strong>Empfohlene Größe:</strong> 1920×1080 px, JPG mit ~80&nbsp;% Qualität, idealerweise unter 350&nbsp;KB pro Bild.</p>
+            <p class="docs-tip"><strong>Tipp:</strong> Wähle Bilder mit etwas dunkleren Bereichen unten — der weiße Text liegt darüber und soll lesbar bleiben.</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">3.2</span> Galerie-Bilder<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Acht Bilder, gemischtes Format:</p>
+            <ul class="docs-list">
+              <li><code>gallery-1.jpg</code> · Hochformat (zeigt sich groß, über 2 Reihen)</li>
+              <li><code>gallery-2.jpg</code> bis <code>gallery-3.jpg</code> · normal</li>
+              <li><code>gallery-4.jpg</code> · Querformat (über 2 Spalten)</li>
+              <li><code>gallery-5.jpg</code> bis <code>gallery-7.jpg</code> · normal</li>
+              <li><code>gallery-8.jpg</code> · Hochformat (über 2 Reihen)</li>
+            </ul>
+            <p><strong>Empfohlene Größe:</strong> Hochformat 1200×1600, Querformat 1600×1200, max. 250&nbsp;KB pro Bild.</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">3.3</span> Bilder optimieren<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Vor dem Hochladen die Bilder verkleinern — die Seite lädt sonst zu langsam:</p>
+            <ul class="docs-list">
+              <li><a href="https://squoosh.app" target="_blank" rel="noopener">Squoosh.app</a> — Browser-Tool, sehr gut</li>
+              <li><a href="https://tinypng.com" target="_blank" rel="noopener">TinyPNG</a> — drag &amp; drop</li>
+              <li>iPhone/iPad: <a href="https://apps.apple.com/at/app/image-size/id670766542" target="_blank" rel="noopener">Image Size</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">3.4</span> Beschreibungen (Alt-Texte) anpassen<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Wenn du Bilder austauschst, passe auch die <code>alt=</code>-Texte an. Such nach <code>alt="Wohnzimmer</code> — dort findest du den ersten. Beschreibe in 4–8 Wörtern, was zu sehen ist.</p>
+            <pre class="docs-code">alt="Wohnzimmer mit Blick zur Terrasse"</pre>
+            <p>Das ist gut für Google und für Screenreader.</p>
+          </div>
+        </details>
+      </section>
+
+      <!-- KAPITEL 4 — DEPLOY -->
+      <section class="docs-chapter" id="k-deploy">
+        <h2 class="docs-chapter__title"><span class="docs-chapter__badge">4</span> Online stellen (GitHub Pages)</h2>
+        <p class="docs-chapter__lead">GitHub Pages ist kostenlos und bringt deine Seite ohne Aufwand ins Netz.</p>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">4.1</span> Repository anlegen<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <ol class="docs-list docs-list--ol">
+              <li>Auf <a href="https://github.com/new" target="_blank" rel="noopener">github.com/new</a> ein neues Repository anlegen.</li>
+              <li>Name: z. B. <code>wohnung-stvalentin</code>.</li>
+              <li>Sichtbarkeit auf <strong>Public</strong> stellen (Pages funktioniert nur bei Public-Repos im Free-Tarif).</li>
+              <li>„Add a README“ NICHT anhaken (du hast schon eines).</li>
+              <li>Auf „Create repository“ klicken.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">4.2</span> Dateien hochladen<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <ol class="docs-list docs-list--ol">
+              <li>Im neuen Repository auf <strong>„uploading an existing file“</strong> klicken.</li>
+              <li>Alle Dateien auf einmal reinziehen: <code>index.html</code>, <code>styles.css</code>, <code>script.js</code>, <code>anleitung.html</code>, <code>anleitung.css</code>, <code>README.md</code> und den ganzen Ordner <code>images/</code>.</li>
+              <li>Unten als Commit-Message „Initial deploy“ eintragen und <strong>„Commit changes“</strong> klicken.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">4.3</span> GitHub Pages aktivieren<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <ol class="docs-list docs-list--ol">
+              <li>Im Repo: <strong>Settings</strong> (oben) → <strong>Pages</strong> (linke Leiste).</li>
+              <li>Unter „Source“: <strong>„Deploy from a branch“</strong> wählen.</li>
+              <li>Branch: <strong><code>main</code></strong>, Folder: <strong><code>/ (root)</code></strong>, dann <strong>„Save“</strong>.</li>
+              <li>Nach ~1 Minute ist die Seite online unter <code>https://DEIN-USERNAME.github.io/wohnung-stvalentin/</code></li>
+            </ol>
+            <p class="docs-tip"><strong>Tipp:</strong> Den Link kannst du gleich in deinen WhatsApp-Status oder die Instagram-Story packen.</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">4.4</span> Eigene Domain verbinden (optional)<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Wenn du eine eigene Domain hast (z. B. bei Netcup):</p>
+            <ol class="docs-list docs-list--ol">
+              <li>Bei GitHub: <strong>Settings → Pages → Custom domain</strong> → deine Domain eintragen.</li>
+              <li>Beim Domain-Anbieter (Netcup) einen <strong><code>CNAME</code></strong>-Eintrag setzen, der auf <code>DEIN-USERNAME.github.io</code> zeigt.</li>
+              <li>Bei Apex-Domains (ohne <code>www</code>) stattdessen vier <strong><code>A</code></strong>-Records: <code>185.199.108.153</code>, <code>185.199.109.153</code>, <code>185.199.110.153</code>, <code>185.199.111.153</code>.</li>
+              <li>Nach ein paar Stunden bei GitHub <strong>„Enforce HTTPS“</strong> anhaken.</li>
+            </ol>
+          </div>
+        </details>
+      </section>
+
+      <!-- KAPITEL 5 — UPDATES -->
+      <section class="docs-chapter" id="k-update">
+        <h2 class="docs-chapter__title"><span class="docs-chapter__badge">5</span> Updates pushen</h2>
+        <p class="docs-chapter__lead">Wenn du etwas geändert hast, lädst du die geänderten Dateien hoch — fertig.</p>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">5.1</span> Datei austauschen über Web-Oberfläche<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <ol class="docs-list docs-list--ol">
+              <li>Im Repository auf die geänderte Datei klicken (z. B. <code>index.html</code>).</li>
+              <li>Stift-Symbol oben rechts (✏️) → Datei wird editierbar.</li>
+              <li>Änderungen einfügen oder ganzen Inhalt ersetzen.</li>
+              <li>Unten Commit-Message schreiben und <strong>„Commit changes“</strong>.</li>
+              <li>GitHub Pages baut automatisch in 30–60 Sekunden neu.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">5.2</span> Mehrere Dateien gleichzeitig ersetzen<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Im Repository auf <strong>„Add file“ → „Upload files“</strong>. Geänderte Dateien einfach reinziehen — sie überschreiben automatisch die alten.</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">5.3</span> Mit FileZilla / per FTP arbeiten<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>GitHub Pages nutzt kein FTP — Änderungen gehen nur über Git oder die Web-Oberfläche. Wenn du lieber FileZilla verwenden willst, hoste die Seite stattdessen direkt auf deinem Netcup-Webspace und lade die Dateien dorthin.</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">5.4</span> Browser-Cache umgehen<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Wenn du Änderungen online nicht sofort siehst:</p>
+            <ul class="docs-list">
+              <li><strong>Mac:</strong> <kbd>⌘</kbd> + <kbd>⇧</kbd> + <kbd>R</kbd></li>
+              <li><strong>Windows:</strong> <kbd>Strg</kbd> + <kbd>F5</kbd></li>
+              <li><strong>iPhone/iPad:</strong> Safari → Adressleiste lange gedrückt halten → „Neu laden ohne Cache“</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <!-- KAPITEL 6 — TROUBLESHOOTING -->
+      <section class="docs-chapter" id="k-troubleshooting">
+        <h2 class="docs-chapter__title"><span class="docs-chapter__badge">6</span> Wenn etwas hakt</h2>
+        <p class="docs-chapter__lead">Die häufigsten Probleme und wie du sie löst.</p>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">6.1</span> Bilder werden nicht angezeigt<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <ul class="docs-list">
+              <li>Liegt die Datei wirklich im Ordner <code>images/</code>?</li>
+              <li>Stimmt der Dateiname exakt? <code>Hero.jpg</code> ≠ <code>hero.jpg</code> (Groß-/Kleinschreibung beachten).</li>
+              <li>Format wirklich <code>.jpg</code>? Nicht <code>.jpeg</code> oder <code>.heic</code>.</li>
+              <li>Datei zu groß? Wenn über 5&nbsp;MB — komprimieren (siehe Schritt 3.3).</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">6.2</span> Slideshow rotiert nicht<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <ul class="docs-list">
+              <li>Mindestens 2 Bilder vorhanden?</li>
+              <li>Wenn der Browser „Bewegung reduzieren“ aktiv hat (iOS-Einstellung), ist das gewollt — die Slideshow ist dann eingefroren.</li>
+              <li><code>script.js</code> wirklich hochgeladen? Browser-Konsole öffnen (F12) und nach Fehlern suchen.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">6.3</span> Karte zeigt falschen Ort<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Such nach <code>48.17087</code>. Tausche die GPS-Koordinaten an allen Stellen — sie kommen zweimal vor:</p>
+            <ol class="docs-list docs-list--ol">
+              <li>Im <code>iframe src="..."</code> (zwei Stellen: <code>bbox=</code> und <code>marker=</code>)</li>
+              <li>Im darunterliegenden Link <code>href="..."</code></li>
+            </ol>
+            <p>Neue Koordinaten findest du auf <a href="https://www.openstreetmap.org" target="_blank" rel="noopener">openstreetmap.org</a> (Rechtsklick → „Adresse anzeigen“).</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">6.4</span> Schriftarten sehen falsch aus<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Die Schriften (DM Sans &amp; DM Serif Display) werden von Google Fonts geladen. Wenn du offline testest, sehen sie kurz wie System-Schriften aus — sobald du online bist, werden sie geladen.</p>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">6.5</span> Layout sieht auf Handy kaputt aus<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>Die Seite ist mobile-first gebaut und sollte auf Handys perfekt aussehen. Falls nicht:</p>
+            <ul class="docs-list">
+              <li>Browser-Cache leeren (siehe Schritt 5.4).</li>
+              <li>In Safari: Einstellungen → Safari → „Verlauf und Websitedaten löschen“.</li>
+              <li>Stelle sicher, dass <code>styles.css</code> nicht versehentlich beschädigt wurde — beim Editieren keine geschweiften Klammern <code>{ }</code> entfernen.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="docs-step">
+          <summary><span class="docs-step__num">6.6</span> Ich hab Mist gebaut — wie zurücksetzen?<svg class="docs-step__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="docs-step__body">
+            <p>GitHub speichert <strong>jede</strong> Version. Du kannst jederzeit zu einer früheren zurück:</p>
+            <ol class="docs-list docs-list--ol">
+              <li>Im Repository auf den <strong>Datei-Verlauf</strong> klicken (Uhr-Symbol oder „History“).</li>
+              <li>Eine ältere Version aussuchen.</li>
+              <li>Dort die Datei öffnen → „Raw“ → Inhalt kopieren.</li>
+              <li>Aktuelle Datei editieren und mit dem alten Inhalt überschreiben.</li>
+            </ol>
+            <p class="docs-tip"><strong>Tipp:</strong> Mach vor größeren Änderungen lieber eine Sicherungskopie der aktuellen Dateien lokal auf deinem Rechner.</p>
+          </div>
+        </details>
+      </section>
+
+      <!-- HILFE-FOOTER -->
+      <div class="docs-help">
+        <h3>Etwas Bestimmtes nicht gefunden?</h3>
+        <p>Hier ist die wichtigste Datei-Übersicht auf einen Blick:</p>
+        <div class="docs-files">
+          <div class="docs-file"><strong>index.html</strong><span>Die Hauptseite — hier stehen alle Texte.</span></div>
+          <div class="docs-file"><strong>styles.css</strong><span>Aussehen der Hauptseite. Nur ändern, wenn du weißt, was du tust.</span></div>
+          <div class="docs-file"><strong>script.js</strong><span>Slideshow, Lightbox, Counter. Normalerweise nichts ändern.</span></div>
+          <div class="docs-file"><strong>anleitung.html</strong><span>Diese Seite hier.</span></div>
+          <div class="docs-file"><strong>anleitung.css</strong><span>Aussehen dieser Anleitung.</span></div>
+          <div class="docs-file"><strong>images/</strong><span>Alle Fotos.</span></div>
+          <div class="docs-file"><strong>README.md</strong><span>Kurz-Zusammenfassung — wird auf GitHub angezeigt.</span></div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <strong>Anleitung</strong>
+          <span>Wartung der Wohnungs-Website</span>
+        </div>
+        <div class="footer__col footer__col--center">
+          <span>© 2026 · Daniel Penzendorfer</span>
+        </div>
+        <div class="footer__col footer__col--right">
+          <a href="index.html" class="footer__link">Zurück zur Wohnungs-Website ↗</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="anleitung.js" defer></script>
+</body>
+</html>

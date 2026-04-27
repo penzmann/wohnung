@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1F2024" />
+
+  <title>3-Zimmer-Eigentumswohnung · 4300 St. Valentin · Privatverkauf</title>
+  <meta name="description" content="72 m² Eigentumswohnung mit Terrasse, absperrbarem Laubengang und Tiefgarage in der Siegfriedstraße 3, 4300 St. Valentin. Sofort bezugsfertig. Privat verkauft, provisionsfrei." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="3-Zimmer-Eigentumswohnung · 4300 St. Valentin" />
+  <meta property="og:description" content="72 m² · Terrasse · absperrbarer Laubengang · Tiefgarage. Sofort bezugsfertig. Privat verkauft, provisionsfrei." />
+  <meta property="og:image" content="images/hero.jpg" />
+  <meta property="og:locale" content="de_AT" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="3-Zimmer-Eigentumswohnung · 4300 St. Valentin" />
+  <meta name="twitter:description" content="72 m² · Terrasse · absperrbarer Laubengang · Tiefgarage. Sofort bezugsfertig." />
+  <meta name="twitter:image" content="images/hero.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23E89B5C'/%3E%3Ctext x='50' y='70' font-family='serif' font-size='60' fill='%23FFF' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Apartment",
+    "name": "3-Zimmer-Eigentumswohnung St. Valentin",
+    "description": "72 m² Eigentumswohnung mit Terrasse, absperrbarem Laubengang, Tiefgaragenplatz und Kellerabteil. Sofort bezugsfertig. Privatverkauf, provisionsfrei.",
+    "numberOfRooms": 3,
+    "floorSize": { "@type": "QuantitativeValue", "value": 72, "unitCode": "MTK" },
+    "yearBuilt": "1999",
+    "image": "images/hero.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Siegfriedstraße 3",
+      "addressLocality": "St. Valentin",
+      "postalCode": "4300",
+      "addressRegion": "Niederösterreich",
+      "addressCountry": "AT"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.172245,
+      "longitude": 14.519771
+    },
+    "hasMap": "https://www.openstreetmap.org/#map=19/48.172245/14.519771"
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Zum Inhalt springen</a>
+
+  <!-- HEADLINE GANZ OBEN -->
+  <header class="topbar">
+    <div class="container">
+      <div class="topbar__row">
+        <span class="wordmark">
+          <span class="wordmark__dot"></span>
+          <span>Siegfriedstraße&nbsp;3 · St.&nbsp;Valentin</span>
+        </span>
+        <span class="badge badge--accent">Privatverkauf</span>
+      </div>
+      <span class="caps caps--accent">3-Zimmer-Eigentumswohnung · 72&nbsp;m²</span>
+      <h1 class="topbar__title">Wohnen mit Substanz — <em>mitten in St.&nbsp;Valentin.</em></h1>
+      <p class="topbar__sub">72&nbsp;m² · Terrasse · <strong>absperrbarer Laubengang</strong> · Tiefgarage. Sofort bezugsfertig, privat verkauft, provisionsfrei.</p>
+      <div class="topbar__cta">
+        <a href="#kontakt" class="btn btn--primary magnetic">
+          <span>Besichtigung anfragen</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#ueberblick" class="btn btn--ghost-dark">Mehr erfahren</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- SLIDESHOW als Banner -->
+  <section class="hero-banner" aria-label="Bilder der Wohnung">
+    <div class="hero-banner__slides" id="heroSlides" aria-hidden="true">
+      <div class="hero-banner__slide is-active" style="background-image: url('images/hero.jpg'), url('images/hero.svg');"></div>
+      <div class="hero-banner__slide" style="background-image: url('images/hero-2.jpg'), url('images/hero-2.svg');"></div>
+      <div class="hero-banner__slide" style="background-image: url('images/hero-3.jpg'), url('images/hero-3.svg');"></div>
+      <div class="hero-banner__slide" style="background-image: url('images/hero-4.jpg'), url('images/hero-4.svg');"></div>
+    </div>
+    <div class="hero-banner__overlay" aria-hidden="true"></div>
+    <div class="hero-banner__dots" id="heroDots" role="tablist" aria-label="Bilder wechseln">
+      <button class="hero-banner__dot is-active" data-slide="0" aria-label="Bild 1"></button>
+      <button class="hero-banner__dot" data-slide="1" aria-label="Bild 2"></button>
+      <button class="hero-banner__dot" data-slide="2" aria-label="Bild 3"></button>
+      <button class="hero-banner__dot" data-slide="3" aria-label="Bild 4"></button>
+    </div>
+  </section>
+
+  <!-- ECKDATEN-STRIP -->
+  <section class="strip section--dark reveal" aria-label="Eckdaten">
+    <div class="container">
+      <div class="strip__grid">
+        <div class="strip__item">
+          <span class="strip__num"><span class="counter" data-target="72" data-decimals="0">0</span><small>m²</small></span>
+          <span class="strip__label">Wohnfläche</span>
+        </div>
+        <div class="strip__item">
+          <span class="strip__num"><span class="counter" data-target="6.25" data-decimals="2">0</span><small>m²</small></span>
+          <span class="strip__label">Terrasse</span>
+        </div>
+        <div class="strip__item">
+          <span class="strip__num"><span class="counter" data-target="3" data-decimals="0">0</span></span>
+          <span class="strip__label">Zimmer</span>
+        </div>
+        <div class="strip__item">
+          <span class="strip__num"><span class="counter" data-target="1999" data-decimals="0" data-nogroup="1">0</span></span>
+          <span class="strip__label">Baujahr</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+
+    <!-- ÜBERBLICK -->
+    <section id="ueberblick" class="section section--cream reveal">
+      <div class="container">
+        <span class="caps">Warum diese Wohnung</span>
+        <h2 class="section__title">Mehr Wohnung fürs&nbsp;Geld.</h2>
+        <p class="section__lead">Im direkten Umfeld entstehen Neubauprojekte ab 450.000&nbsp;€. Diese Wohnung bietet eine vergleichbare Größe, ein gewachsenes Umfeld und sofortige Bezugsfertigkeit — provisionsfrei, direkt vom Eigentümer.</p>
+        <div class="cards-grid cards-grid--3">
+          <article class="card card--accent-1 tilt">
+            <span class="card__num">01</span>
+            <h3 class="card__title">Sofort bezugsfertig</h3>
+            <p>Schlüssel rein, einziehen — keine Bauverzögerung, kein Provisorium.</p>
+          </article>
+          <article class="card card--accent-2 tilt">
+            <span class="card__num">02</span>
+            <h3 class="card__title">Privat &amp; provisionsfrei</h3>
+            <p>Direkt vom Eigentümer. Keine Maklergebühr — gesparte Prozente bleiben bei&nbsp;dir.</p>
+          </article>
+          <article class="card card--accent-3 tilt">
+            <span class="card__num">03</span>
+            <h3 class="card__title">Flexible Konditionen</h3>
+            <p>Übergabe verhandelbar, Möblierung optional, Landesdarlehen zur Übernahme.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS — alle Features kompakt, ohne Doppelung -->
+    <section id="highlights" class="section section--mint reveal">
+      <div class="container">
+        <span class="caps">Highlights</span>
+        <h2 class="section__title">Details, die den Unterschied machen.</h2>
+        <p class="section__lead">Sechs Dinge, die diese Wohnung von einer Standardwohnung abheben — bevor du gleich noch das Beste kennenlernst.</p>
+        <div class="features">
+          <article class="feature spotlight-cursor">
+            <div class="feature__icon feature__icon--1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v4H3zM4 11v9h16v-9M9 14h6"/></svg>
+            </div>
+            <h3 class="feature__title">Tischler-Möbel</h3>
+            <p>Maßgefertigte Einbauten — auf Wunsch zur Möbelablöse mit übernehmbar.</p>
+          </article>
+          <article class="feature spotlight-cursor">
+            <div class="feature__icon feature__icon--2">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2s4 5 4 9a4 4 0 0 1-8 0c0-4 4-9 4-9zM8 20h8M10 22h4"/></svg>
+            </div>
+            <h3 class="feature__title">Gas-Fernwärme</h3>
+            <p>Keine eigene Therme im Haus — wartungsfrei, sauber, zentral versorgt.</p>
+          </article>
+          <article class="feature spotlight-cursor">
+            <div class="feature__icon feature__icon--3">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M5 12V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5M5 12v7h14v-7"/><circle cx="9" cy="16" r="1" fill="currentColor"/></svg>
+            </div>
+            <h3 class="feature__title">Tiefgarage + Keller</h3>
+            <p>Eigener Stellplatz und Kellerabteil — beides inklusive im Kaufpreis.</p>
+          </article>
+          <article class="feature spotlight-cursor">
+            <div class="feature__icon feature__icon--4">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="1"/><path d="M9 6h6M12 10v8M9 14l3-3 3 3"/></svg>
+            </div>
+            <h3 class="feature__title">Lift &amp; barrierefrei</h3>
+            <p>Komfort auf jeder Etage — auch in den 3.&nbsp;Stock kommst du mühelos.</p>
+          </article>
+          <article class="feature spotlight-cursor">
+            <div class="feature__icon feature__icon--5">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>
+            </div>
+            <h3 class="feature__title">Lichtdurchflutet</h3>
+            <p>Helle Wohnräume zur Tagseite — ruhige Schlafräume straßenabgewandt.</p>
+          </article>
+          <article class="feature spotlight-cursor">
+            <div class="feature__icon feature__icon--6">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><circle cx="12" cy="15" r="1.2" fill="currentColor"/></svg>
+            </div>
+            <h3 class="feature__title">Post.at-Paketkasten</h3>
+            <p>Im Erdgeschoss — Pakete landen im Haus, keine Fahrt zur Filiale.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAUBENGANG-SPOTLIGHT — das einzigartige Verkaufsargument -->
+    <section id="laubengang" class="spotlight reveal">
+      <div class="spotlight__bg" aria-hidden="true"><span class="spotlight__shine"></span></div>
+      <div class="container">
+        <div class="spotlight__inner">
+          <div class="spotlight__visual" aria-hidden="true">
+            <div class="spotlight__shape">
+              <span class="spotlight__plus">+</span>
+              <span class="spotlight__sub">Privatbereich</span>
+            </div>
+            <span class="spotlight__sticker">nur für dich</span>
+          </div>
+          <div class="spotlight__content">
+            <span class="caps caps--white">Das Besondere</span>
+            <h2 class="section__title section__title--light section__title--tight">Der Laubengang —<br /><em>absperrbar mit deinem Wohnungsschlüssel.</em></h2>
+            <p class="spotlight__lead">Offiziell eine öffentliche Fläche — aber: <strong>der Laubengang lässt sich mit dem Wohnungsschlüssel absperren.</strong> Damit hat ausschließlich der Bewohner Zugang. Ein zusätzlicher, geschützter Außenbereich direkt vor der Wohnungstür, den du wie deinen eigenen nutzen&nbsp;kannst.</p>
+            <ul class="spotlight__list">
+              <li><span class="spotlight__check">✓</span> Verschlossen mit deinem Wohnungsschlüssel</li>
+              <li><span class="spotlight__check">✓</span> Stauraum, Pflanzen, Kinderwagen — wie du&nbsp;willst</li>
+              <li><span class="spotlight__check">✓</span> Mehr Privatsphäre als jede Standardwohnung</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIE -->
+    <section id="galerie" class="section section--cream reveal">
+      <div class="container">
+        <span class="caps">Galerie</span>
+        <h2 class="section__title">Einblicke.</h2>
+        <p class="section__lead-tight">Wohnzimmer, Küche, Schlafräume, Terrasse. Umfangreiche Fotos auf Anfrage.</p>
+        <div class="gallery">
+          <button class="gallery__item gallery__item--tall" data-src="images/gallery-1.jpg" aria-label="Foto 1 vergrößert anzeigen">
+            <img src="images/gallery-1.jpg" onerror="this.onerror=null;this.src='images/gallery-1.svg';" alt="Wohnzimmer mit Blick zur Terrasse" loading="lazy" />
+          </button>
+          <button class="gallery__item" data-src="images/gallery-2.jpg" aria-label="Foto 2 vergrößert anzeigen">
+            <img src="images/gallery-2.jpg" onerror="this.onerror=null;this.src='images/gallery-2.svg';" alt="Küche mit Tischler-Möbeln" loading="lazy" />
+          </button>
+          <button class="gallery__item" data-src="images/gallery-3.jpg" aria-label="Foto 3 vergrößert anzeigen">
+            <img src="images/gallery-3.jpg" onerror="this.onerror=null;this.src='images/gallery-3.svg';" alt="Schlafzimmer mit Tageslicht" loading="lazy" />
+          </button>
+          <button class="gallery__item gallery__item--wide" data-src="images/gallery-4.jpg" aria-label="Foto 4 vergrößert anzeigen">
+            <img src="images/gallery-4.jpg" onerror="this.onerror=null;this.src='images/gallery-4.svg';" alt="Terrasse mit Sitzplatz" loading="lazy" />
+          </button>
+          <button class="gallery__item" data-src="images/gallery-5.jpg" aria-label="Foto 5 vergrößert anzeigen">
+            <img src="images/gallery-5.jpg" onerror="this.onerror=null;this.src='images/gallery-5.svg';" alt="Zweites Schlafzimmer" loading="lazy" />
+          </button>
+          <button class="gallery__item" data-src="images/gallery-6.jpg" aria-label="Foto 6 vergrößert anzeigen">
+            <img src="images/gallery-6.jpg" onerror="this.onerror=null;this.src='images/gallery-6.svg';" alt="Eingangsbereich und Garderobe" loading="lazy" />
+          </button>
+          <button class="gallery__item" data-src="images/gallery-7.jpg" aria-label="Foto 7 vergrößert anzeigen">
+            <img src="images/gallery-7.jpg" onerror="this.onerror=null;this.src='images/gallery-7.svg';" alt="Absperrbarer Laubengang vor der Wohnungstür" loading="lazy" />
+          </button>
+          <button class="gallery__item" data-src="images/gallery-8.jpg" aria-label="Foto 8 vergrößert anzeigen">
+            <img src="images/gallery-8.jpg" onerror="this.onerror=null;this.src='images/gallery-8.svg';" alt="Außenansicht des Hauses Siegfriedstraße 3" loading="lazy" />
+          </button>
+          <button class="gallery__item" data-src="images/gallery-9.jpg" aria-label="Foto 9 vergrößert anzeigen">
+            <img src="images/gallery-9.jpg" onerror="this.onerror=null;this.src='images/gallery-9.svg';" alt="Badezimmer" loading="lazy" />
+          </button>
+          <button class="gallery__item" data-src="images/gallery-10.jpg" aria-label="Foto 10 vergrößert anzeigen">
+            <img src="images/gallery-10.jpg" onerror="this.onerror=null;this.src='images/gallery-10.svg';" alt="Tiefgaragenplatz und Kellerabteil" loading="lazy" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAGE — zwei Gruppen + Karte -->
+    <section id="lage" class="section section--dark reveal">
+      <div class="container">
+        <span class="caps caps--accent">Lage</span>
+        <h2 class="section__title section__title--light">Mittendrin, ohne Trubel.</h2>
+        <p class="section__lead section__lead--light">Bank gegenüber, Apotheke um die Ecke, Freibad nebenan — und mit dem Hauptbahnhof in zehn Gehminuten bist du in einer Viertelstunde in&nbsp;Linz.</p>
+        <div class="lage">
+          <div class="lage__list">
+
+            <div class="lage__group lage__group--district">
+              <h3 class="lage__heading">Im Viertel — alles fußläufig</h3>
+              <ul>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v8h18v-8M3 10l9-7 9 7M3 10h18"/><path d="M7 13v4M11 13v4M15 13v4"/></svg></span>
+                  <span class="lage__text"><strong>Bank</strong> · gegenüber<small>direkt vor der Haustür</small></span>
+                </li>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 1 1 0 6H9"/></svg></span>
+                  <span class="lage__text"><strong>Besucherparkplätze</strong> · vor dem Haus<small>öffentlich, kostenlos</small></span>
+                </li>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 13c2 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/><path d="M2 18c2 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/><circle cx="14" cy="6" r="2"/><path d="M11 8l1 2"/></svg></span>
+                  <span class="lage__text"><strong>Freibad</strong> · 150&nbsp;m<small>direkter Nachbar im Sommer</small></span>
+                </li>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M3 21h18"/><rect x="9" y="11" width="2.5" height="3"/><rect x="13" y="11" width="2.5" height="3"/><path d="M9 16h6v5H9z"/></svg></span>
+                  <span class="lage__text"><strong><a href="https://valentinum.at/" target="_blank" rel="noopener" class="lage__link">Valentinum</a></strong> · 200&nbsp;m<small>Veranstaltungszentrum</small></span>
+                </li>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 9v6M9 12h6"/></svg></span>
+                  <span class="lage__text"><strong>Apotheke</strong> · 200&nbsp;m</span>
+                </li>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h2l1 3M5 7h17l-3 9H7z"/><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/></svg></span>
+                  <span class="lage__text"><strong>Supermarkt</strong> · 400&nbsp;m</span>
+                </li>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12c0-3 3-5 6-5 1 0 2 .3 3 .9.8-.4 1.7-.6 2.5-.6 2.5 0 4.5 2 4.5 4.5 0 .8-.2 1.5-.5 2.2"/><path d="M5 12h14v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-6z"/><path d="M9 14v4M12 14v4M15 14v4"/></svg></span>
+                  <span class="lage__text"><strong>Bäckerei</strong> · 400&nbsp;m</span>
+                </li>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.5 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg></span>
+                  <span class="lage__text"><strong>Schule &amp; Kindergarten</strong> · 800&nbsp;m</span>
+                </li>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v5a4 4 0 0 0 8 0V3"/><path d="M9 12v3a5 5 0 0 0 5 5 5 5 0 0 0 5-5v-2"/><circle cx="19" cy="10" r="2"/></svg></span>
+                  <span class="lage__text"><strong>Ärztezentrum</strong> · 800&nbsp;m</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="lage__group lage__group--travel">
+              <h3 class="lage__heading">Mit Bahn &amp; Auto schnell weg</h3>
+              <ul>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="2"/><path d="M5 10h14"/><circle cx="9" cy="14" r="1" fill="currentColor"/><circle cx="15" cy="14" r="1" fill="currentColor"/><path d="M7 17l-2 4M17 17l2 4"/></svg></span>
+                  <span class="lage__text"><strong>ÖBB-Hauptbahnhof St.&nbsp;Valentin</strong> · 10&nbsp;Min. zu Fuß<small>Fernverkehr hält. Linz in 15&nbsp;Min · Wien in 1&nbsp;h&nbsp;10&nbsp;Min</small></span>
+                </li>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14l1.5-5h15l1.5 5v3a1 1 0 0 1-1 1h-1.5M19 18h-3.5M9 18H5a1 1 0 0 1-1-1v-3"/><circle cx="7" cy="18" r="1.5" fill="currentColor"/><circle cx="17" cy="18" r="1.5" fill="currentColor"/></svg></span>
+                  <span class="lage__text"><strong>Steyr</strong> · 20&nbsp;Min mit dem Auto</span>
+                </li>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19l5-9 4 6 3-5 6 8H3z"/><circle cx="16" cy="6" r="2"/></svg></span>
+                  <span class="lage__text"><strong>Ennstal</strong> · idyllische Ausflugsregion<small>direkter Anschluss</small></span>
+                </li>
+                <li>
+                  <span class="lage__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21l4-18M19 21l-4-18"/><path d="M11 7h2M11 12h2M11 17h2"/></svg></span>
+                  <span class="lage__text"><strong>A1 Westautobahn</strong> · 3&nbsp;km</span>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+          <div class="lage__map">
+            <iframe title="Karte Siegfriedstraße 3, St. Valentin" src="https://www.openstreetmap.org/export/embed.html?bbox=14.510771%2C48.167745%2C14.528771%2C48.176745&amp;layer=mapnik&amp;marker=48.172245%2C14.519771" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <a class="lage__map-link" href="https://www.openstreetmap.org/?mlat=48.172245&amp;mlon=14.519771#map=19/48.172245/14.519771" target="_blank" rel="noopener">Größere Karte ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ECKDATEN: Quickfacts + Detail-Tabelle -->
+    <section id="eckdaten" class="section section--cream reveal">
+      <div class="container">
+        <span class="caps">Zahlen &amp; Fakten</span>
+        <h2 class="section__title">Auf einen Blick.</h2>
+
+        <div class="quickfacts">
+          <div class="quickfact spotlight-cursor" style="--qf-color: var(--color-accent);">
+            <span class="quickfact__label">Wohnfläche</span>
+            <span class="quickfact__value">72<small>&thinsp;m²</small></span>
+          </div>
+          <div class="quickfact spotlight-cursor" style="--qf-color: var(--color-sage);">
+            <span class="quickfact__label">Zimmer</span>
+            <span class="quickfact__value">3</span>
+          </div>
+          <div class="quickfact spotlight-cursor" style="--qf-color: var(--color-petrol);">
+            <span class="quickfact__label">Terrasse</span>
+            <span class="quickfact__value">6,25<small>&thinsp;m²</small></span>
+          </div>
+          <div class="quickfact quickfact--highlight spotlight-cursor">
+            <span class="quickfact__label">Laubengang</span>
+            <span class="quickfact__value quickfact__value--text">absperrbar</span>
+            <span class="quickfact__hint">mit Wohnungsschlüssel</span>
+          </div>
+          <div class="quickfact spotlight-cursor" style="--qf-color: var(--color-clay);">
+            <span class="quickfact__label">Stockwerk</span>
+            <span class="quickfact__value">3.</span>
+            <span class="quickfact__hint">mit Lift</span>
+          </div>
+          <div class="quickfact spotlight-cursor" style="--qf-color: var(--color-honey);">
+            <span class="quickfact__label">Baujahr</span>
+            <span class="quickfact__value">1999</span>
+          </div>
+          <div class="quickfact spotlight-cursor" style="--qf-color: var(--color-rose);">
+            <span class="quickfact__label">Heizung</span>
+            <span class="quickfact__value quickfact__value--text">Gas-Fernwärme</span>
+          </div>
+          <div class="quickfact spotlight-cursor" style="--qf-color: var(--color-sky);">
+            <span class="quickfact__label">HWB</span>
+            <span class="quickfact__value">54<small>&thinsp;kWh/m²a</small></span>
+            <span class="quickfact__hint">Klasse C</span>
+          </div>
+        </div>
+
+        <details class="facts-toggle">
+          <summary>
+            <span>Alle Details anzeigen</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <dl class="facts">
+            <div class="facts__row"><dt>Adresse</dt><dd>Siegfriedstraße&nbsp;3, 4300&nbsp;St.&nbsp;Valentin · 3.&nbsp;Stock</dd></div>
+            <div class="facts__row"><dt>Bauweise</dt><dd>Massivbauweise · Baujahr 1999</dd></div>
+            <div class="facts__row"><dt>HWB · fGEE</dt><dd>54&nbsp;kWh/m²a · 1,15 · jeweils Klasse&nbsp;C</dd></div>
+            <div class="facts__row"><dt>Heizung</dt><dd>Gas-Fernwärme</dd></div>
+            <div class="facts__row"><dt>Tiefgaragenplatz</dt><dd>inklusive</dd></div>
+            <div class="facts__row"><dt>Kellerabteil</dt><dd>inklusive</dd></div>
+            <div class="facts__row"><dt>Übergabe</dt><dd>ab 01.05.2027 · früher nach Absprache</dd></div>
+            <div class="facts__row"><dt>Landesdarlehen</dt><dd>Laufzeit bis 2030, vom Käufer zu übernehmen</dd></div>
+            <div class="facts__row"><dt>Möbelablöse</dt><dd>4.000&nbsp;€ optional (Tischler-Maßarbeit)</dd></div>
+            <div class="facts__row"><dt>Status</dt><dd>Privatverkauf · provisionsfrei</dd></div>
+          </dl>
+        </details>
+
+        <div class="price-hint">
+          <span class="caps caps--accent">Kaufpreis</span>
+          <p>Kaufpreis und Konditionen besprechen wir gerne persönlich.</p>
+          <a href="#kontakt" class="btn btn--primary btn--small magnetic">Anfragen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT — mit Instagram als 4. Kontaktkarte -->
+    <section id="kontakt" class="section section--accent reveal">
+      <div class="container">
+        <span class="caps">Kontakt</span>
+        <h2 class="section__title">Lass uns reden.</h2>
+
+        <div class="visit-banner">
+          <div class="visit-banner__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="12" cy="15" r="2" fill="currentColor"/></svg>
+          </div>
+          <div>
+            <strong>Besichtigung jederzeit nach Absprache möglich.</strong>
+            <span>Einfach anrufen, schreiben oder per WhatsApp melden — Termin findet&nbsp;sich.</span>
+          </div>
+        </div>
+
+        <div class="contact-cards contact-cards--four">
+          <a class="contact-card spotlight-cursor" href="tel:+436641902024">
+            <div class="contact-card__icon contact-card__icon--phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.86 19.86 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <span class="caps">Telefon</span>
+            <strong>0664&nbsp;/ 190&nbsp;20&nbsp;24</strong>
+            <span class="contact-card__hint">Daniel direkt anrufen</span>
+          </a>
+          <a class="contact-card spotlight-cursor" href="mailto:Daniel.Penzendorfer@icloud.com?subject=Anfrage%203-Zimmer-Wohnung%20Siegfriedstra%C3%9Fe%203">
+            <div class="contact-card__icon contact-card__icon--mail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </div>
+            <span class="caps">E-Mail</span>
+            <strong class="contact-card__email">Daniel.Penzendorfer@icloud.com</strong>
+            <span class="contact-card__hint">Antwort meist binnen 24h</span>
+          </a>
+          <a class="contact-card spotlight-cursor" href="https://wa.me/436641902024?text=Hallo%20Daniel%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Wohnung%20in%20der%20Siegfriedstra%C3%9Fe." target="_blank" rel="noopener">
+            <div class="contact-card__icon contact-card__icon--wa">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <span class="caps">WhatsApp</span>
+            <strong>Direkt schreiben</strong>
+            <span class="contact-card__hint">Schnell &amp; unkompliziert</span>
+          </a>
+          <a class="contact-card contact-card--ig spotlight-cursor" href="https://www.instagram.com/penzmann/" target="_blank" rel="noopener">
+            <div class="contact-card__icon contact-card__icon--ig">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </div>
+            <span class="caps">Instagram</span>
+            <strong>Schreib mir auf Instagram</strong>
+            <p class="contact-card__text">Direktnachricht an <em>@penzmann</em> — ich antworte meist binnen weniger Stunden und schicke dir gerne weitere Eindrücke der Wohnung.</p>
+          </a>
+        </div>
+
+        <p class="privacy-note">Privatverkauf · provisionsfrei · keine Maklerleistungen</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <strong>3-Zimmer-Eigentumswohnung</strong>
+          <span>Siegfriedstraße&nbsp;3, 4300&nbsp;St.&nbsp;Valentin</span>
+        </div>
+        <div class="footer__col footer__col--center">
+          <span>© 2026 · Daniel Penzendorfer</span>
+        </div>
+        <div class="footer__col footer__col--right">
+          <button type="button" class="footer__link" id="impressumBtn">Impressum &amp; Datenschutz</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#kontakt" class="floating-cta" id="floatingCta" aria-label="Schnellkontakt">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.86 19.86 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <span>Kontakt</span>
+  </a>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Bildansicht">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Schließen">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Vorheriges Bild">‹</button>
+    <img class="lightbox__img" id="lightboxImg" alt="" />
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Nächstes Bild">›</button>
+  </div>
+
+  <div class="modal" id="impressumModal" role="dialog" aria-modal="true" aria-labelledby="impressumTitle">
+    <div class="modal__inner">
+      <button class="modal__close" id="impressumClose" aria-label="Schließen">×</button>
+      <h2 id="impressumTitle">Impressum &amp; Datenschutz</h2>
+      <p class="caps">Offenlegung gem. §&nbsp;5 ECG &amp; §&nbsp;25 MedienG</p>
+      <h3>Diensteanbieter</h3>
+      <p>Daniel Penzendorfer<br />Siegfriedstraße&nbsp;3<br />4300&nbsp;St.&nbsp;Valentin<br />Österreich</p>
+      <h3>Kontakt</h3>
+      <p>Telefon: 0664&nbsp;/ 190&nbsp;20&nbsp;24<br />E-Mail: Daniel.Penzendorfer@icloud.com<br />Instagram: <a href="https://www.instagram.com/penzmann/" target="_blank" rel="noopener" class="modal__link">@penzmann</a></p>
+      <h3>Zweck der Website</h3>
+      <p>Privater Verkauf einer Eigentumswohnung. Keine gewerbliche Tätigkeit, keine Maklerleistungen. Diese Website dient ausschließlich der Information potenzieller&nbsp;Käufer.</p>
+      <h3>Datenschutz</h3>
+      <p>Diese Website setzt keine Tracking-Cookies, kein Analytics, kein Werbe-Tracking. Beim Aufruf werden lediglich technisch notwendige Logfiles vom Hosting-Anbieter gespeichert. Die OpenStreetMap-Karte wird beim Laden eingebunden — dabei kann deine IP-Adresse an OpenStreetMap übermittelt werden. Google Fonts werden über die Google-CDN geladen.</p>
+      <h3>Haftungsausschluss</h3>
+      <p>Alle Angaben wurden mit größter Sorgfalt erstellt, dennoch kann keine Gewähr für Richtigkeit und Vollständigkeit übernommen werden. Maßgeblich sind die Informationen aus dem persönlichen Gespräch und die Unterlagen vor&nbsp;Vertragsabschluss.</p>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

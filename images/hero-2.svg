@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A2520"/>
+      <stop offset="60%" stop-color="#1F2024"/>
+      <stop offset="100%" stop-color="#7BA084" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect fill="url(#g)" width="1600" height="800"/>
+  <circle cx="1200" cy="200" r="180" fill="#7BA084" fill-opacity="0.18"/>
+  <circle cx="1200" cy="200" r="100" fill="#7BA084" fill-opacity="0.14"/>
+  <text x="1200" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="140" fill="#7BA084" font-style="italic" opacity="0.9">W</text>
+  <text x="80" y="730" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#FBF7EE" letter-spacing="4" font-weight="600" opacity="0.85">FOTO FOLGT — PLATZHALTER</text>
+</svg>
